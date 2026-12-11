@@ -1,0 +1,20 @@
+{
+  "name": "sahi",
+  "package": "sahi",
+  "version": "1.0.0",
+  "title": "مكتبة sahi للغة APL",
+  "description": "مكتبة sahi للغة APL. كلمات عربية للغة APL تلف حزمة sahi.",
+  "entry": "sahi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sahi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sahi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sahi"
+}
